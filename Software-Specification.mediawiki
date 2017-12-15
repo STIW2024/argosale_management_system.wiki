@@ -6,6 +6,7 @@ Functional Requirement
    User shall insert username, password, email, phone number and address to register and access the system.
 
 2. Login System (Admin,User)
+
    Admin/User shall insert username and password to login to the system.
    The system shall display an error message if the Admin/User insert either username or password incorrectly.
    Admin/User can reset the password or username if the user insert wrongly.
@@ -60,6 +61,7 @@ Non-Functional Requirement
    The system enables to have recover plan (backup) in order to avoid any unexpected problems.
 
 3. Reliability
+
    The system should be crash not more than once per 5 hours in a day.
    The system able reload again and function as perfect normal after the crash happened.
    
