@@ -1,1 +1,1 @@
-Use Case Specification
+[Use Case Specification](https://github.com/STIW2024/argosale_management_system/blob/245771/Use_Case_Specification.docx)
