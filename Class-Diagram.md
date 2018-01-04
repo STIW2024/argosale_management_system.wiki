@@ -1,1 +1,1 @@
-[Class Diagram](https://github.com/STIW2024/argosale_management_system/blob/245771/ClassDiagram.output.pdf)
+[Class Diagram]
