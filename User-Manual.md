@@ -35,5 +35,5 @@
 In addition, user can view the company background by click on aboutus button.
 
 ![contact us](https://user-images.githubusercontent.com/33799735/34578718-f9402078-f1c0-11e7-9d18-ad75325ae794.PNG)
-Last but no least, user can left heir comment and feedback by fill in the contact us form. 
-The comment and feedback will submit and save to the database. 
+## Last but no least, user can left heir comment and feedback by fill in the contact us form. 
+## The comment and feedback will submit and save to the database. 
