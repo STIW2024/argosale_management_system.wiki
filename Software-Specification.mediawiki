@@ -1,6 +1,5 @@
 Functional Requirement
 
-
 1. Register Account (User) 
    User shall register as a member to access the purchasing system.
    User shall insert username, password, email, phone number and address to register and access the system.
@@ -8,42 +7,27 @@ Functional Requirement
 2. Login System (Admin,User)
    Admin/User shall insert username and password to login to the system.
    The system shall display an error message if the Admin/User insert either username or password incorrectly.
-   Admin/User can reset the password or username if the user insert wrongly.
    
-3. Manage Personal Information (Admin,User)
-   Admin/User shall able to update their personal information such as user name, password, email, phone number and address.
-   The system shall verify the old password before change to new password.
-   The system shall display successful message if the Admin/User confirm making change for personal information.
-   The system shall display error message to Admin/User if their insert wrong old password.
-   The system shall display declined message if the Admin/User decline making change for personal information.
+3. View Product Information (User)
+   The system shall display detailed information of the products.
+   The system shall display detailed product categorization to the user.
 
-4. View Product Information (User)
-   The system shall display detailed information of the products  to the buyer such as product name, price, picture, rating and etc.
-   The system shall display detailed product categorization to the buyer.
-
-5. Search Product (Admin/User)
+4. Search Product (Admin/User)
    Admin/User can search the product information by select the search text on the screen.
    The system shall display all the matching products based on the search
    The system shall enable Admin/User to navigate between the search results.
    The system shall notify the Admin/User when no matching product is found on the search.
 
-6. Manage Product Information (Admin)
-   Admin can add product(s) according to the category to the system.
-   Admin can delete product(s) according to the category to the system.    
-   Admin can update the product information from the system.
-   The system shall display confirmation message to admin for the existing change of the product information.
-   The system shall display declined message if the admin decline making change of the product information.
-
-7. Educational and Professional (Admin/User)
+5. Educational and Professional (Admin/User)
    Admin/User can view the tuitorial by select the educational and professional button.
    Admin/User can click on the video based on the selected information.
    Admin/User can download the document by click on the link.
 
-8. About Us (Admin/User)
+6. About Us (Admin/User)
    Admin/User can view the introduction of the website by select the about us button.
    The system shall display information of the website after Admin/User select the about us button.
    
-9. Contact Us (Admin/User)
+7. Contact Us (Admin/User)
    Admin/User can view the contact information by select the contact us button.
    The system shall display the contact information after Admin/User select the contact us button.
 
