@@ -32,7 +32,7 @@
 ![3 way to plant 1](https://user-images.githubusercontent.com/33799735/34578615-96109104-f1c0-11e7-93b0-80e0e3bce66b.PNG)
 ## 3.3. The sstem will display a download link for user to download the pdf file about way to plant of category.
 ![about us](https://user-images.githubusercontent.com/33799735/34578667-d3decf1e-f1c0-11e7-980f-4ec17618fc17.PNG)
-In addition, user can view the company background by click on aboutus button.
+## In addition, user can view the company background by click on aboutus button.
 
 ![contact us](https://user-images.githubusercontent.com/33799735/34578718-f9402078-f1c0-11e7-9d18-ad75325ae794.PNG)
 ## Last but no least, user can left heir comment and feedback by fill in the contact us form. 
